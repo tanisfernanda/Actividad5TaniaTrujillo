@@ -1,7 +1,4 @@
-"""
-Módulo de Modelos de Datos (models.py)
-Define los esquemas Pydantic v2 y el conversor de ObjectId para la Guardería Canina.
-"""
+
 
 from datetime import datetime
 from typing import Optional, Any

@@ -28,7 +28,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Evento de inicio del servidor para verificar la conexión a MongoDB
+
 @app.on_event("startup")
 async def startup_db_client():
     await verificar_conexion()
