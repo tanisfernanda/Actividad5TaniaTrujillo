@@ -15,7 +15,7 @@ from database import coleccion_estancias, verificar_conexion
 # Instancia de FastAPI con metadatos para Swagger UI
 app = FastAPI(
     title="API Guardería Canina - SENA ADSO",
-    description="API RESTful asíncrona con FastAPI y MongoDB (FARM Stack) - Omar Andres Mayorga Cruz",
+    description="API RESTful asíncrona con FastAPI y MongoDB (FARM Stack) - Tania Trujillo",
     version="1.0.0"
 )
 
@@ -42,7 +42,7 @@ async def startup_db_client():
 async def root():
     return {
         "mensaje": "Bienvenido a la API Asíncrona de Guardería Canina con MongoDB (SENA ADSO)",
-        "aprendiz": "Omar Andres Mayorga Cruz",
+        "aprendiz": "Tania Trujillo",
         "documentacion": "/docs"
     }
 
